@@ -5,16 +5,18 @@ import DraggableCard from './components/DraggableCard';
 import EventsTimeline from './components/EventTimeline';
 import Events from './components/events';
 import BookACall from './components/BookACall';
+import Testimonial from './components/Testimonial';
+import Community from './components/Community';
+import NewEvents from './components/NewEvents';
+
 
 const App = () => {
   
   return (
     <>
-      {/* <Events/> */}
-      {/* <DraggableCard/> */}
-      <div className="min-h-screen bg-background">
-      <BookACall calendlyUrl="https://calendly.com/your-calendly-link" />
-    </div>
+      <NewEvents/>
+      <Community/> 
+      <BookACall calendlyUrl="https://calendly.com/" />
   </>
   )
 }
